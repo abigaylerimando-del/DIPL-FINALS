@@ -1,25 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Simple App</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Note Pad</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <main class="app-wrapper">
+    <!-- Header -->
+    <header>
+      <h1>NOTE PAD</h1>
+      <nav>
+        <ul>
+          <li><a href="#login">Login</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#topics">Topics</a></li>
+          <li><a href="#notes">Notes</a></li>
+        </ul>
+      </nav>
+    </header>
 
-<div class="login-box">
-  <h2>Login</h2>
-  <input id="username" placeholder="Username">
-  <button onclick="login()">Login</button>
+    <!-- Login Section -->
+    <section id="login" class="login-box">
+      <h2>Login</h2>
+      <form id="loginForm" onsubmit="login(); return false;">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required />
+        <button type="submit">Login</button>
+      </form>
 
-  <p>Existing Users:</p>
-  <ul id="userList"></ul>
-</div>
+      <aside class="user-list">
+        <h3>Existing Users</h3>
+        <ul id="userList"></ul>
+      </aside>
+    </section>
 
-<div class="topics">
-  <h2>Topics</h2>
-  <div id="topicsArea"></div>
-</div>
-
-<script src="script.js"></script>
-</body>
-</html>
+    <!-- Registration Section -->
