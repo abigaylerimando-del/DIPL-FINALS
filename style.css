@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #eef6ff;
+}
+
+.login-box, .topics {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.topic {
+  padding: 10px;
+  background: #f4faff;
+  margin: 6px 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
